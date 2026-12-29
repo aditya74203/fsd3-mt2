@@ -1,6 +1,6 @@
 // Update these constants with your full name and roll number before submission
-const STUDENT_NAME = 'Aditya';
-const ROLL_NUMBER = '25B01010727';
+const STUDENT_NAME = 'Aaditya';
+const ROLL_NUMBER = '2500320100002';
 
 function Footer() {
   return (
