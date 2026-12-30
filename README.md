@@ -122,4 +122,5 @@ Open `http://localhost:5173` in your browser.
    - Root Directory: `frontend`
    - Build Command: `npm install && npm run build`
    - Publish Directory: `dist`
-   - Environment Variables: `VITE_API_URL` https://fsd3-mt2-zglv.onrender.com
+   - Environment Variables: `VITE_API_URL` https://fsd3-mt2-1-e0el.onrender.com
+b
