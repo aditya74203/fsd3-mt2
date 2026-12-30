@@ -117,9 +117,9 @@ Open `http://localhost:5173` in your browser.
    - Root Directory: `backend`
    - Build Command: `npm install`
    - Start Command: `npm start`
-   - Environment Variables: `MONGO_URI` (MongoDB Atlas URI), `CLIENT_URL` (your deployed frontend URL)
+   - Environment Variables: `MONGO_URI` (MongoDB Atlas URI), `CLIENT_URL` https://fsd3-mt2-zglv.onrender.com
 2. **Frontend (Static Site)**:
    - Root Directory: `frontend`
    - Build Command: `npm install && npm run build`
    - Publish Directory: `dist`
-   - Environment Variables: `VITE_API_URL` (your deployed Render backend URL)
+   - Environment Variables: `VITE_API_URL` https://fsd3-mt2-zglv.onrender.com
